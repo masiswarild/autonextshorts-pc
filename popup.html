@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>AutoNextShorts</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AutoNextShorts</h1>
+    <p class="subtitle">YouTube Shorts / Reels / TikTok</p>
+
+    <label class="row">
+      <span>Otomatik geçiş aktif</span>
+      <input type="checkbox" id="enabled" checked />
+    </label>
+
+    <label class="row" style="margin-top:8px;">
+      <span>Sponsorlu Shorts'u direkt geç</span>
+      <input type="checkbox" id="skipSponsoredShorts" checked />
+    </label>
+
+    <div class="field">
+      <label for="mode">Geçiş modu</label>
+      <select id="mode">
+        <option value="onEnd">Video bittiğinde geç (Önerilen)</option>
+        <option value="timer">Sabit süre dolunca geç</option>
+      </select>
+    </div>
+
+    <div class="field" id="delayBox" style="display:none;">
+      <label for="delaySec">Süre: <strong id="delayLabel">15</strong> sn</label>
+      <input type="range" id="delaySec" min="3" max="120" value="15" />
+    </div>
+
+    <div class="status" id="status">Ayarlar hazır.</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

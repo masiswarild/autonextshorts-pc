@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AutoNextShorts (PC)",
+  "version": "1.3.0",
+  "description": "YouTube Shorts, Instagram Reels ve TikTok akislarinda sponsorlu ogeleri atlar ve videolar bitince siradaki videoya gecer.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.instagram.com/*",
+    "*://*.tiktok.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.instagram.com/*",
+        "*://*.tiktok.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "AutoNextShorts",
+    "default_popup": "popup.html"
+  }
+}
